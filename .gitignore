@@ -1,0 +1,6 @@
+/data/
+/artifacts/
+/catboost_info/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
